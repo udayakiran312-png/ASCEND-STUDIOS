@@ -111,13 +111,6 @@ const products: Product[] = [
     price: 2699,
     image: "/images/products/men-midnight-quarter-zip.png",
   },
-  {
-    id: 13,
-    name: "Contrast Raglan Sweatshirt",
-    category: "Outerwear",
-    price: 1999,
-    image: "/images/products/mens-collection-hero.png",
-  },
 ];
 
 const formatPrice = (price: number) =>
